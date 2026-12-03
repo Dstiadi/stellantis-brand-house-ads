@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terima Kasih — Permintaan Penawaran Diterima</title>
+  <!-- Noindex agar halaman konversi tidak muncul langsung di pencarian organik tanpa iklan/form -->
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- CUSTOMIZE: Pasang GTM / Google Ads Conversion Snippet di sini jika memakai URL destination tracking -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-XXXXXXXXX');
+    gtag('event', 'conversion', {'send_to': 'AW-XXXXXXXXX/AbCdEfGhIjKlMnOpQrSt'});
+  </script>
+  -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark">SBH</span>
+        <span class="brand-text-wrap">
+          <span class="brand-title" data-brand-name>Stellantis Brand House</span>
+          <span class="brand-sub" data-subbrand-tagline>JEEP • CITROËN • LEAPMOTOR</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" style="max-width: 680px;">
+      <div class="lead-card" style="text-align: center; padding: 36px 28px;">
+        <div style="width: 64px; height: 64px; border-radius: 50%; background: #dcfce7; color: #16a34a; display: grid; place-items: center; font-size: 2rem; margin: 0 auto 18px;">✓</div>
+        <h1 class="section-title" style="margin-bottom: 10px;">Terima Kasih, <span id="ty-name">Calon Pelanggan</span>!</h1>
+        <p class="section-desc" style="margin-bottom: 22px;">
+          Permintaan penawaran Anda untuk <strong id="ty-car">Konsultasi Unit Mobil</strong> (<span id="ty-method">Kredit</span>) telah kami terima. Konsultan Sales kami akan menghubungi nomor <strong id="ty-phone">-</strong> dalam waktu maksimal 10–15 menit pada jam operasional.
+        </p>
+
+        <div style="background: #f8fafc; border: 1px solid var(--color-border); border-radius: 12px; padding: 18px; text-align: left; margin-bottom: 24px;">
+          <strong style="display: block; margin-bottom: 8px; color: var(--color-primary);">Langkah Selanjutnya:</strong>
+          <ul style="margin: 0; padding-left: 18px; color: var(--color-text-muted); font-size: 0.92rem;">
+            <li>Pastikan nomor WhatsApp Anda aktif untuk menerima PDF brosur &amp; simulasi DP resmi.</li>
+            <li>Butuh respon instan sekarang juga? Klik tombol WhatsApp di bawah untuk langsung terhubung.</li>
+          </ul>
+        </div>
+
+        <div style="display: grid; gap: 10px;">
+          <a href="#" id="ty-wa-btn" class="btn btn-wa btn-block">💬 Langsung Chat WhatsApp Sales Sekarang</a>
+          <a href="index.html" class="btn btn-outline btn-block">← Kembali ke Halaman Utama</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/tracking.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const cfg = window.SITE_CONFIG;
+      if (cfg) {
+        document.querySelectorAll("[data-brand-name]").forEach((el) => {
+          el.textContent = cfg.business.brandName;
+        });
+      }
+
+      try {
+        const raw = sessionStorage.getItem("latest_lead_summary");
+        if (raw) {
+          const lead = JSON.parse(raw);
+          document.getElementById("ty-name").textContent = lead.fullName || "Calon Pelanggan";
+          document.getElementById("ty-car").textContent = lead.carName || "Unit Pilihan";
+          document.getElementById("ty-method").textContent = lead.paymentMethod || "Kredit";
+          document.getElementById("ty-phone").textContent = lead.phone || "-";
+
+          const waBtn = document.getElementById("ty-wa-btn");
+          if (waBtn && cfg) {
+            const msg = encodeURIComponent(
+              `Halo ${cfg.business.brandName}, saya ${lead.fullName} baru saja mengisi form di website untuk unit ${lead.carName} (${lead.paymentMethod}). Mohon info penawarannya.`
+            );
+            waBtn.href = `https://wa.me/${cfg.contact.whatsappNumber}?text=${msg}`;
+          }
+        }
+      } catch (e) {}
+
+      // Push event pageview/conversion thank_you ke dataLayer
+      if (window.AdsTracker) {
+        window.AdsTracker.trackEvent("thank_you_page_view", { page: "thank-you.html" });
+      }
+    });
+  </script>
+</body>
+</html>

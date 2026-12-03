@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" fill="none">
+  <rect width="600" height="380" fill="#f1f5f9"/>
+  <ellipse cx="300" cy="295" rx="220" ry="18" fill="#cbd5e1"/>
+  <path d="M90 235 C90 212 104 192 136 184 L196 132 C214 118 238 112 272 112 L405 112 C442 112 465 125 488 154 L528 176 C546 184 554 202 554 228 L554 252 C554 262 546 268 534 268 L104 268 C94 268 90 258 90 235 Z" fill="#334155"/>
+  <path d="M208 136 C222 126 242 122 272 122 L332 122 L332 174 L176 174 Z" fill="#0f172a"/>
+  <path d="M344 122 L404 122 C432 122 450 132 466 154 L478 174 L344 174 Z" fill="#0f172a"/>
+  <path d="M512 194 L548 200 L545 212 L510 206 Z" fill="#38bdf8"/>
+  <path d="M92 196 L118 192 L116 204 L92 206 Z" fill="#ef4444"/>
+  <circle cx="172" cy="264" r="38" fill="#0f172a" stroke="#64748b" stroke-width="3"/>
+  <circle cx="172" cy="264" r="22" fill="#e2e8f0"/>
+  <circle cx="172" cy="264" r="9" fill="#334155"/>
+  <circle cx="458" cy="264" r="38" fill="#0f172a" stroke="#64748b" stroke-width="3"/>
+  <circle cx="458" cy="264" r="22" fill="#e2e8f0"/>
+  <circle cx="458" cy="264" r="9" fill="#334155"/>
+  <text x="300" y="346" text-anchor="middle" fill="#64748b" font-family="sans-serif" font-size="12" font-weight="600">SUV 1.5 TURBO • FOTO KATALOG</text>
+</svg>

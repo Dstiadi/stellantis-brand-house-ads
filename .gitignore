@@ -1,0 +1,16 @@
+# Sistem Operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# File Lingkungan & Log
+.env
+.env.local
+*.log
+npm-debug.log*

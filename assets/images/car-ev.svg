@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" fill="none">
+  <rect width="600" height="380" fill="#f1f5f9"/>
+  <ellipse cx="300" cy="295" rx="215" ry="18" fill="#cbd5e1"/>
+  <path d="M96 240 C96 218 112 198 142 188 L206 134 C228 118 258 114 294 114 L398 114 C440 114 472 132 498 162 L536 184 C550 192 556 208 556 232 L556 254 C556 263 548 268 536 268 L110 268 C100 268 96 259 96 240 Z" fill="#0284c7"/>
+  <path d="M218 138 C236 126 260 123 292 123 L342 123 L342 174 L182 174 Z" fill="#0f172a"/>
+  <path d="M352 123 L398 123 C430 123 456 136 476 158 L488 174 L352 174 Z" fill="#0f172a"/>
+  <path d="M510 194 L550 200 L547 212 L508 206 Z" fill="#38bdf8"/>
+  <path d="M98 198 L124 194 L122 206 L98 208 Z" fill="#ef4444"/>
+  <circle cx="176" cy="264" r="36" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+  <circle cx="176" cy="264" r="21" fill="#e0f2fe"/>
+  <circle cx="176" cy="264" r="8" fill="#0284c7"/>
+  <circle cx="456" cy="264" r="36" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+  <circle cx="456" cy="264" r="21" fill="#e0f2fe"/>
+  <circle cx="456" cy="264" r="8" fill="#0284c7"/>
+  <text x="300" y="346" text-anchor="middle" fill="#64748b" font-family="sans-serif" font-size="12" font-weight="600">ELECTRIC CROSSOVER • FOTO KATALOG</text>
+</svg>

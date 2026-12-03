@@ -1,0 +1,36 @@
+name: Cek Kualitas Website
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Cek file wajib Google Ads Landing Page
+        run: |
+          for file in index.html thank-you.html privacy-policy.html css/style.css js/config.js js/tracking.js js/app.js; do
+            if [ ! -f "$file" ]; then
+              echo "File wajib tidak ditemukan: $file"
+              exit 1
+            fi
+          done
+          echo "Semua file utama tersedia."
+
+      - name: Cek sintaks JavaScript
+        run: |
+          node --check js/config.js
+          node --check js/tracking.js
+          node --check js/app.js
+          echo "Sintaks JavaScript valid."
