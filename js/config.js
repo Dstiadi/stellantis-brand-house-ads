@@ -21,8 +21,8 @@ window.SITE_CONFIG = {
 
   // 2. PROFIL SALES CONSULTANT (ISI SESUAI KARTU NAMA SALES ANDA)
   salesConsultant: {
-    name: "Nama Sales Anda",
-    role: "Sales Consultant — PT. Wahana Wirawan Palembang",
+    name: "Feby Fiona",
+    role: "Sales Head — PT. Wahana Wirawan Palembang",
     branch: "Stellantis Brand House (Indomobil Group)",
     badge: "Authorized Sales Advisor",
     experienceText: "Melayani Cash & Kredit, Trade In, Garansi Baterai Seumur Hidup*, Free Service & Part*"
@@ -31,9 +31,9 @@ window.SITE_CONFIG = {
   // 3. KONTAK KONVERSI (TELEPON & WHATSAPP SALES)
   contact: {
     // Ganti dengan nomor WhatsApp aktif Anda (format 628..., tanpa '+' dan spasi)
-    whatsappNumber: "6281234567890",
-    phoneDisplay: "0812-3456-7890",
-    phoneHref: "+6281234567890",
+    whatsappNumber: "6282183991720",
+    phoneDisplay: "0821-8399-1720",
+    phoneHref: "+6282183991720",
     defaultWaMessage: "Halo Sales Stellantis Brand House Palembang, saya melihat brosur/iklan Jeep, Citroën & Leapmotor. Boleh minta info promo & simulasi kreditnya?"
   },
 
@@ -42,7 +42,7 @@ window.SITE_CONFIG = {
     gtmId: "GTM-XXXXXXX",
     googleAdsId: "AW-XXXXXXXXX",
     conversionLabelLead: "AbCdEfGhIjKlMnOpQrSt",
-    conversionLabelWhatsApp: "UvWxYz1234567890AbCd",
+    conversionLabelWhatsApp: "UvWxYz2183991720AbCd",
     conversionLabelPhone: "EfGhIjKlMnOpQrStUvWx",
     ga4MeasurementId: "G-XXXXXXXXXX",
     redirectThankYouUrl: "thank-you.html"
