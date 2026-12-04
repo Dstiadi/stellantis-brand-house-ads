@@ -25,7 +25,7 @@ window.SITE_CONFIG = {
     name: "Feby Fiona",
     role: "Sales Head — Indomobil Stellantis Palembang",
     branch: "PT. Wahana Wirawan Palembang (Indomobil Group)",
-    badge: "Authorized Sales Advisor",
+    badge: "Sales Head",
     experienceText: "Angsuran Ringan & Murah • Program 2x Bayar • Trade In • Cash & Kredit"
   },
 
@@ -34,7 +34,7 @@ window.SITE_CONFIG = {
     whatsappNumber: "6282183991720",
     phoneDisplay: "0821-8399-1720",
     phoneHref: "+6282183991720",
-    defaultWaMessage: "Halo Sales Indomobil Stellantis Palembang (Jl. Demang Lebar Daun No.24), saya melihat brosur Jeep / Citroën / Leapmotor. Boleh minta info promo Angsuran Ringan & Program 2x Bayarnya?"
+    defaultWaMessage: "Halo Ibu Feby Fiona (Sales Head Indomobil Stellantis Palembang - Jl. Demang Lebar Daun No.24), saya melihat brosur Jeep / Citroën / Leapmotor. Boleh minta info promo Angsuran Ringan & Program 2x Bayarnya?"
   },
 
   // 4. GOOGLE ADS & ANALYTICS TRACKING IDs
