@@ -39,7 +39,7 @@ window.SITE_CONFIG = {
 
   // 4. GOOGLE ADS & ANALYTICS TRACKING IDs
   tracking: {
-    gtmId: "GTM-XXXXXXX",
+    gtmId: "GTM-N5M3GB69",
     googleAdsId: "AW-XXXXXXXXX",
     conversionLabelLead: "AbCdEfGhIjKlMnOpQrSt",
     conversionLabelWhatsApp: "UvWxYz2183991720AbCd",
