@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * LOGIKA INTERAKTIF - STELLANTIS BRAND HOUSE (JEEP • CITROËN • LEAPMOTOR)
+ * LOGIKA INTERAKTIF - JEEP INDOMOBIL PALEMBANG
  * ============================================================================
  */
 
@@ -134,7 +134,7 @@
       container.innerHTML = `
         <iframe
           src="${embedUrl}"
-          title="${videoData.title || "Video Produk Stellantis"}"
+          title="${videoData.title || "Video Produk Jeep Indomobil Palembang"}"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowfullscreen
         ></iframe>
@@ -155,7 +155,7 @@
     // Mode Default: Interactive Cinematic Showroom Video Reel
     const frames = (videoData.frames && videoData.frames.length > 0)
       ? videoData.frames
-      : [{ image: videoData.posterImage || "assets/images/showroom-overview.jpg", caption: videoData.title || "Stellantis Brand House" }];
+      : [{ image: videoData.posterImage || "assets/images/showroom-overview.jpg", caption: videoData.title || "Jeep Indomobil Palembang" }];
 
     let frameIdx = 0;
     let progress = 0;
@@ -305,7 +305,7 @@
       <article class="car-card" data-category="${car.category}">
         <div class="car-card-media">
           <span class="car-badge">${car.badge}</span>
-          <img src="${car.image}" alt="${car.name} — Stellantis Brand House" loading="lazy" width="600" height="375" />
+          <img src="${car.image}" alt="${car.name} — Jeep Indomobil Palembang" loading="lazy" width="600" height="375" />
           <button type="button" class="car-video-pill js-open-video-modal" data-car-id="${car.id}">
             ▶ Video Unit (${car.video?.duration || "01:00"})
           </button>
@@ -527,7 +527,7 @@
         }
 
         const selectedCarObj = cfg.cars.find((c) => c.id === carSelect?.value);
-        const carName = selectedCarObj ? selectedCarObj.name : "Jeep / Citroën / Leapmotor";
+        const carName = selectedCarObj ? selectedCarObj.name : "Jeep Indomobil Palembang";
 
         const leadSummary = {
           fullName,

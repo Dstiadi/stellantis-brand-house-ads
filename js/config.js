@@ -1,29 +1,29 @@
 /**
  * ============================================================================
- * KONFIGURASI UTAMA - INDOMOBIL STELLANTIS PALEMBANG
+ * KONFIGURASI UTAMA - JEEP INDOMOBIL PALEMBANG
  * PT. Wahana Wirawan Palembang (Indomobil Group)
  * Jl. Demang Lebar Daun No.24, Depan RS. Siti Khodijah, Palembang
  * ============================================================================
  */
 
 window.SITE_CONFIG = {
-  // 1. IDENTITAS BRAND HOUSE & PERUSAHAAN RESMI
+  // 1. IDENTITAS BRAND & PERUSAHAAN RESMI
   business: {
-    brandName: "Indomobil Stellantis",
-    subBrandTagline: "JEEP • CITROËN • LEAPMOTOR",
+    brandName: "Jeep Indomobil Palembang",
+    subBrandTagline: "PT. WAHANA WIRAWAN PALEMBANG • INDOMOBIL GROUP",
     legalEntity: "PT. Wahana Wirawan Palembang (Indomobil Group)",
     motto: "Freedom of Mobility for Everyone",
     address: "Jl. Demang Lebar Daun No.24, Depan RS. Siti Khodijah, Palembang",
     operationalHours: "Senin - Sabtu: 08.30 - 17.00 WIB | Minggu: By Appointment",
-    email: "sales@stellantispalembang.id",
+    email: "sales@jeepindomobilpalembang.id",
     cityArea: "Palembang, Sumatera Selatan & Seluruh Indonesia",
-    promoDeadlineText: "Angsuran Ringan & Murah • Program 2x BAYAR • Indomobil Stellantis Palembang"
+    promoDeadlineText: "Jeep Indomobil Palembang • Angsuran Ringan & Murah • Program 2x BAYAR"
   },
 
-  // 2. PROFIL SALES CONSULTANT
+  // 2. PROFIL SALES HEAD
   salesConsultant: {
     name: "Feby Fiona",
-    role: "Sales Head — Indomobil Stellantis Palembang",
+    role: "Sales Head — Jeep Indomobil Palembang",
     branch: "PT. Wahana Wirawan Palembang (Indomobil Group)",
     badge: "Sales Head",
     experienceText: "Angsuran Ringan & Murah • Program 2x Bayar • Trade In • Cash & Kredit"
@@ -34,7 +34,7 @@ window.SITE_CONFIG = {
     whatsappNumber: "6282183991720",
     phoneDisplay: "0821-8399-1720",
     phoneHref: "+6282183991720",
-    defaultWaMessage: "Halo Ibu Feby Fiona (Sales Head Indomobil Stellantis Palembang - Jl. Demang Lebar Daun No.24), saya melihat brosur Jeep / Citroën / Leapmotor. Boleh minta info promo Angsuran Ringan & Program 2x Bayarnya?"
+    defaultWaMessage: "Halo Ibu Feby Fiona (Sales Head Jeep Indomobil Palembang - Jl. Demang Lebar Daun No.24), saya melihat penawaran Jeep di website. Boleh minta info pricelist, promo Angsuran Ringan & Program 2x Bayarnya?"
   },
 
   // 4. GOOGLE ADS & ANALYTICS TRACKING IDs
@@ -56,214 +56,148 @@ window.SITE_CONFIG = {
     maxDpPercent: 50
   },
 
-  // 6. HIGHLIGHT VIDEO SHOWCASE
+  // 6. HIGHLIGHT VIDEO SHOWCASE JEEP INDOMOBIL PALEMBANG
   videoHighlights: [
     {
-      id: "hl-leapmotor-c10",
-      brand: "LEAPMOTOR C10",
-      title: "Video Unit Leapmotor C10 — Range 503 Km (Rp 628.000.000)",
-      description: "Tonton video asli Leapmotor C10 Flagship EV SUV. Dilengkapi Garansi Baterai Seumur Hidup*, Free Service & Part*, serta Program 2x Bayar.",
-      duration: "Video Asli",
-      videoType: "mp4",
-      videoUrl: "assets/videos/leapmotor-c10.mp4",
-      posterImage: "assets/images/leapmotor-c10-1.jpeg",
-      carId: "leapmotor-c10"
-    },
-    {
-      id: "hl-rubicon",
-      brand: "JEEP",
-      title: "Jeep (4 Doors, 2 Doors, Gladiator) — Rp 2.471.000.000",
-      description: "Walkaround Jeep Wrangler Rubicon unit display di showroom Indomobil Stellantis Palembang. Siap Cash, Kredit & Trade In.",
+      id: "hl-rubicon-4d",
+      brand: "JEEP WRANGLER RUBICON 4-DOOR",
+      title: "Walkaround Jeep Wrangler Rubicon 4-Door — Showroom Indomobil Palembang",
+      description: "Lihat langsung tampilan eksterior ikonik, kabin luas 4-pintu, dan sistem penggerak 4x4 tangguh Jeep Wrangler Rubicon yang siap dipesan.",
       duration: "01:15",
       videoType: "reel",
       videoUrl: "",
       posterImage: "assets/images/jeep-rubicon-showroom.jpg",
-      carId: "jeep-wrangler-rubicon",
+      carId: "jeep-wrangler-4door",
       frames: [
-        { image: "assets/images/jeep-rubicon-showroom.jpg", caption: "Jeep Wrangler Rubicon — Ready Display Showroom Palembang" },
-        { image: "assets/images/jeep-rubicon-angle.jpg", caption: "Jeep 4 Doors, 2 Doors, Gladiator — Rp 2.471.000.000" },
-        { image: "assets/images/brosur-stellantis-palembang.jpg", caption: "Indomobil Stellantis — Jl. Demang Lebar Daun No.24 Palembang" }
+        { image: "assets/images/jeep-rubicon-showroom.jpg", caption: "Jeep Wrangler Rubicon 4-Door — Ready Display Showroom Palembang" },
+        { image: "assets/images/jeep-rubicon-angle.jpg", caption: "Desain Ikonik 4x4 • Harga Mulai Rp 2.471.000.000" },
+        { image: "assets/images/brosur-stellantis-palembang.jpg", caption: "Penawaran Resmi Jeep Indomobil Palembang (Indomobil Group)" }
       ]
     },
     {
-      id: "hl-c3-aircross",
-      brand: "CITROËN",
-      title: "Citroën C3 Aircross (Rp 308,9 Jt) & Ë-C3 320 Km (Rp 245 Jt)",
-      description: "Foto detail unit Citroën C3 Aircross 7-Seater dan Citroën Ë-C3 Electric dengan program Angsuran Ringan & Murah.",
-      duration: "01:10",
+      id: "hl-rubicon-2d",
+      brand: "JEEP WRANGLER 2-DOOR & GLADIATOR",
+      title: "Jeep Wrangler 2-Door & Jeep Gladiator 4x4 — Ikon Off-Road Sejati",
+      description: "Pilihan varian Jeep 2-Door yang lincah dan Jeep Gladiator double-cabin tangguh untuk kebutuhan hobi, ekspedisi, maupun gaya hidup.",
+      duration: "01:05",
       videoType: "reel",
       videoUrl: "",
-      posterImage: "assets/images/c3-aircross-1.jpeg",
-      carId: "citroen-c3-aircross",
+      posterImage: "assets/images/jeep-rubicon-angle.jpg",
+      carId: "jeep-wrangler-2door",
       frames: [
-        { image: "assets/images/c3-aircross-1.jpeg", caption: "Citroën C3 Aircross — Rp 308.900.000 (SUV 7 Penumpang)" },
-        { image: "assets/images/c3-aircross-2.jpeg", caption: "Desain Eksterior Tangguh & Suspensi Nyaman Khas Citroën" },
-        { image: "assets/images/c3-aircross-3.jpeg", caption: "Detail Unit Citroën C3 Aircross — Siap Test Drive" },
-        { image: "assets/images/citroen-ec3-range.jpg", caption: "Citroën Ë-C3 Electric — Range 320 Km • Rp 245.000.000" }
+        { image: "assets/images/jeep-rubicon-angle.jpg", caption: "Jeep Wrangler Rubicon — Ground Clearance Tinggi & Ban All-Terrain" },
+        { image: "assets/images/showroom-overview.jpg", caption: "Tersedia di Showroom Indomobil Palembang • Siap Konsultasi" },
+        { image: "assets/images/jeep-rubicon-showroom.jpg", caption: "Free Service & Part* • Program Angsuran Ringan & 2x Bayar" }
       ]
     },
     {
-      id: "hl-leapmotor-b10",
-      brand: "LEAPMOTOR B10",
-      title: "Leapmotor B10 — Jarak Tempuh 516 Km (Rp 509.000.000)",
-      description: "Lihat tampilan detail Leapmotor B10 dengan jarak tempuh terjauh 516 km, Garansi Baterai Seumur Hidup*, dan Free Service & Part*.",
+      id: "hl-showroom-palembang",
+      brand: "SHOWROOM INDOMOBIL PALEMBANG",
+      title: "Showroom Tour Jeep Indomobil Palembang — Jl. Demang Lebar Daun No.24",
+      description: "Kunjungi showroom resmi PT. Wahana Wirawan Palembang di Jl. Demang Lebar Daun No.24 (Depan RS. Siti Khodijah) atau jadwalkan test drive bersama Ibu Feby Fiona.",
       duration: "00:55",
       videoType: "reel",
       videoUrl: "",
-      posterImage: "assets/images/leapmotor-b10-1.jpeg",
-      carId: "leapmotor-b10",
+      posterImage: "assets/images/showroom-exterior.jpg",
+      carId: "jeep-gladiator",
       frames: [
-        { image: "assets/images/leapmotor-b10-1.jpeg", caption: "Leapmotor B10 — Jarak Tempuh 516 Km • Rp 509.000.000" },
-        { image: "assets/images/leapmotor-b10-2.jpeg", caption: "Garansi Baterai Seumur Hidup* & Program 2x Bayar" }
+        { image: "assets/images/showroom-exterior.jpg", caption: "Fasad Resmi Showroom Indomobil Palembang (Depan RS. Siti Khodijah)" },
+        { image: "assets/images/showroom-overview.jpg", caption: "Area Display Unit Showroom & Konsultasi Sales Head" },
+        { image: "assets/images/jeep-rubicon-showroom.jpg", caption: "Layanan Cash, Kredit, Trade In & Test Drive Resmi" }
       ]
     }
   ],
 
-  // 7. KATALOG 5 PRODUK RESMI (FOTO & HARGA SESUAI BROSUR + FOLDER D:\Job)
+  // 7. KATALOG UNIT RESMI JEEP INDOMOBIL PALEMBANG
   cars: [
     {
-      id: "jeep-wrangler-rubicon",
-      name: "Jeep (4 Doors, 2 Doors, Gladiator)",
-      category: "jeep",
-      categoryLabel: "JEEP",
-      badge: "Ready Showroom • 4x4 Legend",
+      id: "jeep-wrangler-4door",
+      name: "Jeep Wrangler Rubicon 4-Door",
+      category: "wrangler-4d",
+      categoryLabel: "JEEP WRANGLER • 4 DOORS",
+      badge: "Ready Showroom • Best Seller 4x4",
       otrPrice: 2471000000,
       dpStart: 494200000,
       monthlyStart: 46200000,
       transmission: "8-Speed AT 4x4",
-      seats: "4 / 2 Doors & Gladiator",
-      fuel: "2.0L Turbo 4x4",
+      seats: "5 Penumpang (4-Door)",
+      fuel: "2.0L Turbo (270 HP)",
       image: "assets/images/jeep-rubicon-showroom.jpg",
       highlights: [
-        "Free Service & Part* (S&K Berlaku)",
-        "Angsuran Ringan & Program 2x Bayar",
-        "Terima Trade In • Cash & Kredit"
+        "Sistem 4x4 Rock-Trac Heavy Duty & Tru-Lok®",
+        "Free Service & Part* Resmi Indomobil Group",
+        "Angsuran Ringan, Program 2x Bayar & Trade In"
       ],
       video: {
         videoType: "reel",
         videoUrl: "",
         duration: "01:15",
-        title: "Video Unit Jeep (4 Doors, 2 Doors, Gladiator)",
+        title: "Video Unit Jeep Wrangler Rubicon 4-Door",
         frames: [
-          { image: "assets/images/jeep-rubicon-showroom.jpg", caption: "Jeep Wrangler Rubicon — Unit Showroom Palembang" },
-          { image: "assets/images/jeep-rubicon-angle.jpg", caption: "Harga Rp 2.471.000.000 • Indomobil Stellantis" },
-          { image: "assets/images/brosur-stellantis-palembang.jpg", caption: "Brosur Resmi PT. Wahana Wirawan Palembang" }
+          { image: "assets/images/jeep-rubicon-showroom.jpg", caption: "Jeep Wrangler Rubicon 4-Door — Unit Display Palembang" },
+          { image: "assets/images/jeep-rubicon-angle.jpg", caption: "Harga Mulai Rp 2.471.000.000 • Jeep Indomobil Palembang" },
+          { image: "assets/images/showroom-overview.jpg", caption: "Konsultasi Resmi Bersama Sales Head Feby Fiona" }
         ]
       }
     },
     {
-      id: "citroen-ec3",
-      name: "Citroën Ë-C3 All Electric",
-      category: "citroen",
-      categoryLabel: "CITROËN",
-      badge: "Range 320 km • Rp 245 Jt",
-      otrPrice: 245000000,
-      dpStart: 36750000,
-      monthlyStart: 4550000,
-      transmission: "Automatic EV",
-      seats: "5 Penumpang",
-      fuel: "Listrik (320 km)",
-      image: "assets/images/citroen-ec3-front.jpg",
+      id: "jeep-wrangler-2door",
+      name: "Jeep Wrangler Rubicon 2-Door",
+      category: "wrangler-2d",
+      categoryLabel: "JEEP WRANGLER • 2 DOORS",
+      badge: "Iconic 2-Door • 4x4 Legend",
+      otrPrice: 2471000000,
+      dpStart: 494200000,
+      monthlyStart: 46200000,
+      transmission: "8-Speed AT 4x4",
+      seats: "4 Penumpang (2-Door)",
+      fuel: "2.0L Turbo (270 HP)",
+      image: "assets/images/jeep-rubicon-angle.jpg",
       highlights: [
-        "Jarak Tempuh 320 Km • Garansi Baterai Seumur Hidup*",
-        "Free Service & Part* + DC Fast Charging CCS-2",
-        "Angsuran Ringan & Program 2x Bayar"
+        "Wheelbase Kompak Lincah untuk Medan Off-Road Ekstrem",
+        "Free Service & Part* Resmi Indomobil Group",
+        "Tersedia Pembelian Cash, Kredit & Trade In"
       ],
       video: {
         videoType: "reel",
         videoUrl: "",
         duration: "01:05",
-        title: "Video Walkaround Citroën Ë-C3 (320 km)",
+        title: "Video Unit Jeep Wrangler Rubicon 2-Door",
         frames: [
-          { image: "assets/images/citroen-ec3-range.jpg", caption: "Citroën Ë-C3 — Jarak Tempuh 320 km • Rp 245.000.000" },
-          { image: "assets/images/citroen-ec3-front.jpg", caption: "Desain Stylish & Suspensi Nyaman Khas Prancis" },
-          { image: "assets/images/citroen-ec3-interior.jpg", caption: "Kabin Nyaman + Port Fast Charging CCS-2" }
+          { image: "assets/images/jeep-rubicon-angle.jpg", caption: "Jeep Wrangler 2-Door — Ikon Klasik Off-Road" },
+          { image: "assets/images/jeep-rubicon-showroom.jpg", caption: "Atap & Pintu Modular Khas Wrangler" },
+          { image: "assets/images/brosur-stellantis-palembang.jpg", caption: "Informasi Resmi Jeep Indomobil Palembang" }
         ]
       }
     },
     {
-      id: "citroen-c3-aircross",
-      name: "Citroën C3 Aircross SUV",
-      category: "citroen",
-      categoryLabel: "CITROËN",
-      badge: "Rp 308,9 Jt • SUV 7-Seater",
-      otrPrice: 308900000,
-      dpStart: 25000000,
-      monthlyStart: 5800000,
-      transmission: "6-Speed Automatic",
-      seats: "7 Penumpang",
-      fuel: "1.2L PureTech Turbo",
-      image: "assets/images/c3-aircross-1.jpeg",
+      id: "jeep-gladiator",
+      name: "Jeep Gladiator Rubicon 4x4",
+      category: "gladiator",
+      categoryLabel: "JEEP GLADIATOR • DOUBLE CABIN",
+      badge: "4x4 Utility & Lifestyle",
+      otrPrice: 2471000000,
+      dpStart: 494200000,
+      monthlyStart: 46200000,
+      transmission: "8-Speed AT 4x4",
+      seats: "5 Penumpang + Bak",
+      fuel: "4x4 Heavy Duty",
+      image: "assets/images/showroom-overview.jpg",
       highlights: [
+        "Kapasitas Angkut & Towing Tangguh Khas Jeep",
         "Free Service & Part* Resmi Indomobil Group",
-        "Angsuran Ringan & Murah • Program 2x Bayar",
-        "Terima Trade In • Cash & Kredit"
+        "Angsuran Ringan, Program 2x Bayar & Trade In"
       ],
       video: {
         videoType: "reel",
         videoUrl: "",
         duration: "00:55",
-        title: "Video Unit Citroën C3 Aircross SUV",
+        title: "Video Preview Jeep Gladiator — Indomobil Palembang",
         frames: [
-          { image: "assets/images/c3-aircross-1.jpeg", caption: "Citroën C3 Aircross — Rp 308.900.000" },
-          { image: "assets/images/c3-aircross-2.jpeg", caption: "SUV 7-Seater Nyaman untuk Keluarga" },
-          { image: "assets/images/c3-aircross-3.jpeg", caption: "Unit Ready di Indomobil Stellantis Palembang" },
-          { image: "assets/images/c3-aircross-4.jpeg", caption: "Program Angsuran Ringan & 2x Bayar" }
+          { image: "assets/images/showroom-exterior.jpg", caption: "Showroom Resmi Jeep Indomobil Palembang" },
+          { image: "assets/images/showroom-overview.jpg", caption: "Lineup Jeep 4 Doors, 2 Doors & Gladiator" },
+          { image: "assets/images/jeep-rubicon-showroom.jpg", caption: "Hubungi Feby Fiona (0821-8399-1720) untuk Ketersediaan Unit" }
         ]
-      }
-    },
-    {
-      id: "leapmotor-b10",
-      name: "Leapmotor B10 Electric SUV",
-      category: "leapmotor",
-      categoryLabel: "LEAPMOTOR",
-      badge: "Range 516 km • Rp 509 Jt",
-      otrPrice: 509000000,
-      dpStart: 76350000,
-      monthlyStart: 9450000,
-      transmission: "Single Speed EV",
-      seats: "5 Penumpang",
-      fuel: "Listrik (516 km)",
-      image: "assets/images/leapmotor-b10-1.jpeg",
-      highlights: [
-        "Jarak Tempuh 516 Km • Garansi Baterai Seumur Hidup*",
-        "Free Service & Part* Resmi Indomobil Group",
-        "Angsuran Ringan & Program 2x Bayar"
-      ],
-      video: {
-        videoType: "reel",
-        videoUrl: "",
-        duration: "00:50",
-        title: "Video Unit Leapmotor B10 (Range 516 km)",
-        frames: [
-          { image: "assets/images/leapmotor-b10-1.jpeg", caption: "Leapmotor B10 — Jarak Tempuh 516 Km • Rp 509.000.000" },
-          { image: "assets/images/leapmotor-b10-2.jpeg", caption: "Garansi Baterai Seumur Hidup* & Free Service & Part*" }
-        ]
-      }
-    },
-    {
-      id: "leapmotor-c10",
-      name: "Leapmotor C10 Flagship EV SUV",
-      category: "leapmotor",
-      categoryLabel: "LEAPMOTOR",
-      badge: "Range 503 km • Rp 628 Jt",
-      otrPrice: 628000000,
-      dpStart: 94200000,
-      monthlyStart: 11650000,
-      transmission: "Single Speed EV",
-      seats: "5 Penumpang",
-      fuel: "Listrik (503 km)",
-      image: "assets/images/leapmotor-c10-1.jpeg",
-      highlights: [
-        "Jarak Tempuh 503 Km • Garansi Baterai Seumur Hidup*",
-        "Free Service & Part* • Video Asli Unit Tersedia",
-        "Angsuran Ringan & Program 2x Bayar"
-      ],
-      video: {
-        videoType: "mp4",
-        videoUrl: "assets/videos/leapmotor-c10.mp4",
-        duration: "Video MP4",
-        title: "Video Asli Unit Leapmotor C10 (Range 503 km)"
       }
     }
   ]
